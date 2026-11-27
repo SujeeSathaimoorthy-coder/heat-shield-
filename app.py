@@ -1,4 +1,4 @@
-"""Heat Shield - Streamlit app (Week 3 skeleton).
+"""Heat Shield - Streamlit app.
 
 Run it:  streamlit run app.py
 Three tabs: 1 Site survey, 2 Upload, 3 Results.
@@ -11,7 +11,12 @@ import streamlit as st
 
 from acclimatization import SOURCE as ACCLIM_SOURCE
 from acclimatization import calendar
+from exports import calendar_ics, schedule_xlsx
+from jha import build_jha
+from jha import to_bytes as jha_bytes
 from loaders import RosterError, load_roster
+from plan import build_plan
+from plan import to_bytes as plan_bytes
 from triggers import daily_triggers, load_rules, rule_for_state
 from weather import WeatherError, load_station_csv, weather_for_zip
 from workrest import NIOSH_URL, OREGON_URL, add_work_rest, band_table
@@ -130,6 +135,7 @@ with results_tab:
         st.warning("Choose or upload weather on the Upload tab.")
         st.stop()
 
+
     rule_id, rule_note = rule_for_state(state if state != "Other" else "")
     rule = rules[rule_id]
     st.subheader(f"Rule used: {rule['name']}")
@@ -177,6 +183,37 @@ with results_tab:
             st.dataframe(cal, hide_index=True, width="stretch")
         st.caption(f"Source: {ACCLIM_SOURCE}. New: 20, 40, 60, 80, 100%. Returning: 50, 60, 80, 100%. "
                    "Assumption: the worker works every day from their start or return date.")
+
+    # Downloads (Week 4)
+    st.subheader("Download your heat plan")
+    survey = {
+        "state": state, "setting": setting, "industry": industry,
+        "sun": sun, "sun_label": sun_label, "workload": workload,
+        "clothing": clothing, "clothing_label": clothing_label,
+        "shade": shade, "water_minutes": water_minutes, "crew_size": crew_size,
+        "shift_hours": shift_hours, "languages": languages, "er": er, "rule_note": rule_note,
+    }
+    cal_table = cal if roster is not None else None
+    word = "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    col_a, col_b = st.columns(2)
+    with col_a:
+        st.download_button("Written heat plan (Word)",
+                           plan_bytes(build_plan(rule, survey, days, cal_table, rules_date)),
+                           file_name="heat_plan.docx", mime=word)
+        st.download_button("Work/rest schedule and calendar (Excel)",
+                           schedule_xlsx(days, band_table(), hourly, cal_table, rule["name"]),
+                           file_name="heat_schedule.xlsx",
+                           mime="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet")
+    with col_b:
+        if roster is not None:
+            st.download_button("Job hazard sheets, one per job (Word)",
+                               jha_bytes(build_jha(roster["job"])),
+                               file_name="job_hazard_analysis.docx", mime=word)
+            st.download_button("Slow-start calendar (Google / Outlook .ics)",
+                               calendar_ics(roster, first_day, len(days), shift_hours),
+                               file_name="slow_start_calendar.ics", mime="text/calendar")
+        else:
+            st.info("Add a roster on the Upload tab to get the job hazard sheets and the calendar file.")
 
 st.divider()
 st.caption(f"{NOT_LEGAL_ADVICE}  Rules file reviewed {rules_date}.  Built by Sujee Sathai for ChiEAC.")
