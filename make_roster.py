@@ -9,14 +9,16 @@ import pandas as pd
 
 random.seed(1)
 
-# The 5 Boston pilot sites and the jobs at each one
+# 5 made-up sites, one for each kind of pilot business.
+# (Never use real business names in sample data: ChiEAC rule 4.)
 sites = {
-    "Jean Brooks Landscapes": ["Landscaper", "Crew Lead"],
-    "Duffy Roofing Co.": ["Roofer", "Roofing Helper"],
-    "Olympia Moving & Storage": ["Mover", "Warehouse Worker"],
-    "M&M BBQ": ["Line Cook", "Dishwasher"],
-    "A C Hand Car Wash": ["Car Washer", "Detailer"],
+    "Sample Landscaping Co.": ["Landscaper", "Crew Lead"],
+    "Sample Roofing Co.": ["Roofer", "Roofing Helper"],
+    "Sample Moving & Storage": ["Mover", "Warehouse Worker"],
+    "Sample Restaurant": ["Line Cook", "Dishwasher"],
+    "Sample Car Wash": ["Car Washer", "Detailer"],
 }
+
 
 # Languages workers might speak
 languages = ["English", "Spanish", "Portuguese", "Haitian Creole", "Vietnamese"]

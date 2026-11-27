@@ -1,0 +1,425 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Heat Shield//Slow start calendar//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:W001-20250622@heat-shield
+DTSTAMP:20261127T104419
+DTSTART:20250622T070000
+DTEND:20250622T083600
+SUMMARY:W001: 20% in the heat (1.6 h)
+DESCRIPTION:New worker (Roofer\, Sample Roofing Co.). Slow start from NIOSH
+  2016-106 Table 4-1. Heat Shield helps you plan for heat safety. It does n
+ ot replace a licensed safety professional or an attorney.
+END:VEVENT
+BEGIN:VEVENT
+UID:W001-20250623@heat-shield
+DTSTAMP:20261127T104419
+DTSTART:20250623T070000
+DTEND:20250623T101200
+SUMMARY:W001: 40% in the heat (3.2 h)
+DESCRIPTION:New worker (Roofer\, Sample Roofing Co.). Slow start from NIOSH
+  2016-106 Table 4-1. Heat Shield helps you plan for heat safety. It does n
+ ot replace a licensed safety professional or an attorney.
+END:VEVENT
+BEGIN:VEVENT
+UID:W001-20250624@heat-shield
+DTSTAMP:20261127T104419
+DTSTART:20250624T070000
+DTEND:20250624T114800
+SUMMARY:W001: 60% in the heat (4.8 h)
+DESCRIPTION:New worker (Roofer\, Sample Roofing Co.). Slow start from NIOSH
+  2016-106 Table 4-1. Heat Shield helps you plan for heat safety. It does n
+ ot replace a licensed safety professional or an attorney.
+END:VEVENT
+BEGIN:VEVENT
+UID:W001-20250625@heat-shield
+DTSTAMP:20261127T104419
+DTSTART:20250625T070000
+DTEND:20250625T132400
+SUMMARY:W001: 80% in the heat (6.4 h)
+DESCRIPTION:New worker (Roofer\, Sample Roofing Co.). Slow start from NIOSH
+  2016-106 Table 4-1. Heat Shield helps you plan for heat safety. It does n
+ ot replace a licensed safety professional or an attorney.
+END:VEVENT
+BEGIN:VEVENT
+UID:W004-20250621@heat-shield
+DTSTAMP:20261127T104419
+DTSTART:20250621T070000
+DTEND:20250621T110000
+SUMMARY:W004: 50% in the heat (4.0 h)
+DESCRIPTION:Returning worker (Car Washer\, Sample Car Wash). Slow start fro
+ m NIOSH 2016-106 Table 4-1. Heat Shield helps you plan for heat safety. It
+  does not replace a licensed safety professional or an attorney.
+END:VEVENT
+BEGIN:VEVENT
+UID:W004-20250622@heat-shield
+DTSTAMP:20261127T104419
+DTSTART:20250622T070000
+DTEND:20250622T114800
+SUMMARY:W004: 60% in the heat (4.8 h)
+DESCRIPTION:Returning worker (Car Washer\, Sample Car Wash). Slow start fro
+ m NIOSH 2016-106 Table 4-1. Heat Shield helps you plan for heat safety. It
+  does not replace a licensed safety professional or an attorney.
+END:VEVENT
+BEGIN:VEVENT
+UID:W004-20250623@heat-shield
+DTSTAMP:20261127T104419
+DTSTART:20250623T070000
+DTEND:20250623T132400
+SUMMARY:W004: 80% in the heat (6.4 h)
+DESCRIPTION:Returning worker (Car Washer\, Sample Car Wash). Slow start fro
+ m NIOSH 2016-106 Table 4-1. Heat Shield helps you plan for heat safety. It
+  does not replace a licensed safety professional or an attorney.
+END:VEVENT
+BEGIN:VEVENT
+UID:W005-20250624@heat-shield
+DTSTAMP:20261127T104419
+DTSTART:20250624T070000
+DTEND:20250624T110000
+SUMMARY:W005: 50% in the heat (4.0 h)
+DESCRIPTION:Returning worker (Roofing Helper\, Sample Roofing Co.). Slow st
+ art from NIOSH 2016-106 Table 4-1. Heat Shield helps you plan for heat saf
+ ety. It does not replace a licensed safety professional or an attorney.
+END:VEVENT
+BEGIN:VEVENT
+UID:W005-20250625@heat-shield
+DTSTAMP:20261127T104419
+DTSTART:20250625T070000
+DTEND:20250625T114800
+SUMMARY:W005: 60% in the heat (4.8 h)
+DESCRIPTION:Returning worker (Roofing Helper\, Sample Roofing Co.). Slow st
+ art from NIOSH 2016-106 Table 4-1. Heat Shield helps you plan for heat saf
+ ety. It does not replace a licensed safety professional or an attorney.
+END:VEVENT
+BEGIN:VEVENT
+UID:W005-20250626@heat-shield
+DTSTAMP:20261127T104419
+DTSTART:20250626T070000
+DTEND:20250626T132400
+SUMMARY:W005: 80% in the heat (6.4 h)
+DESCRIPTION:Returning worker (Roofing Helper\, Sample Roofing Co.). Slow st
+ art from NIOSH 2016-106 Table 4-1. Heat Shield helps you plan for heat saf
+ ety. It does not replace a licensed safety professional or an attorney.
+END:VEVENT
+BEGIN:VEVENT
+UID:W006-20250624@heat-shield
+DTSTAMP:20261127T104419
+DTSTART:20250624T070000
+DTEND:20250624T083600
+SUMMARY:W006: 20% in the heat (1.6 h)
+DESCRIPTION:New worker (Car Washer\, Sample Car Wash). Slow start from NIOS
+ H 2016-106 Table 4-1. Heat Shield helps you plan for heat safety. It does 
+ not replace a licensed safety professional or an attorney.
+END:VEVENT
+BEGIN:VEVENT
+UID:W006-20250625@heat-shield
+DTSTAMP:20261127T104419
+DTSTART:20250625T070000
+DTEND:20250625T101200
+SUMMARY:W006: 40% in the heat (3.2 h)
+DESCRIPTION:New worker (Car Washer\, Sample Car Wash). Slow start from NIOS
+ H 2016-106 Table 4-1. Heat Shield helps you plan for heat safety. It does 
+ not replace a licensed safety professional or an attorney.
+END:VEVENT
+BEGIN:VEVENT
+UID:W006-20250626@heat-shield
+DTSTAMP:20261127T104419
+DTSTART:20250626T070000
+DTEND:20250626T114800
+SUMMARY:W006: 60% in the heat (4.8 h)
+DESCRIPTION:New worker (Car Washer\, Sample Car Wash). Slow start from NIOS
+ H 2016-106 Table 4-1. Heat Shield helps you plan for heat safety. It does 
+ not replace a licensed safety professional or an attorney.
+END:VEVENT
+BEGIN:VEVENT
+UID:W006-20250627@heat-shield
+DTSTAMP:20261127T104419
+DTSTART:20250627T070000
+DTEND:20250627T132400
+SUMMARY:W006: 80% in the heat (6.4 h)
+DESCRIPTION:New worker (Car Washer\, Sample Car Wash). Slow start from NIOS
+ H 2016-106 Table 4-1. Heat Shield helps you plan for heat safety. It does 
+ not replace a licensed safety professional or an attorney.
+END:VEVENT
+BEGIN:VEVENT
+UID:W008-20250623@heat-shield
+DTSTAMP:20261127T104419
+DTSTART:20250623T070000
+DTEND:20250623T110000
+SUMMARY:W008: 50% in the heat (4.0 h)
+DESCRIPTION:Returning worker (Landscaper\, Sample Landscaping Co.). Slow st
+ art from NIOSH 2016-106 Table 4-1. Heat Shield helps you plan for heat saf
+ ety. It does not replace a licensed safety professional or an attorney.
+END:VEVENT
+BEGIN:VEVENT
+UID:W008-20250624@heat-shield
+DTSTAMP:20261127T104419
+DTSTART:20250624T070000
+DTEND:20250624T114800
+SUMMARY:W008: 60% in the heat (4.8 h)
+DESCRIPTION:Returning worker (Landscaper\, Sample Landscaping Co.). Slow st
+ art from NIOSH 2016-106 Table 4-1. Heat Shield helps you plan for heat saf
+ ety. It does not replace a licensed safety professional or an attorney.
+END:VEVENT
+BEGIN:VEVENT
+UID:W008-20250625@heat-shield
+DTSTAMP:20261127T104419
+DTSTART:20250625T070000
+DTEND:20250625T132400
+SUMMARY:W008: 80% in the heat (6.4 h)
+DESCRIPTION:Returning worker (Landscaper\, Sample Landscaping Co.). Slow st
+ art from NIOSH 2016-106 Table 4-1. Heat Shield helps you plan for heat saf
+ ety. It does not replace a licensed safety professional or an attorney.
+END:VEVENT
+BEGIN:VEVENT
+UID:W009-20250623@heat-shield
+DTSTAMP:20261127T104419
+DTSTART:20250623T070000
+DTEND:20250623T083600
+SUMMARY:W009: 20% in the heat (1.6 h)
+DESCRIPTION:New worker (Line Cook\, Sample Restaurant). Slow start from NIO
+ SH 2016-106 Table 4-1. Heat Shield helps you plan for heat safety. It does
+  not replace a licensed safety professional or an attorney.
+END:VEVENT
+BEGIN:VEVENT
+UID:W009-20250624@heat-shield
+DTSTAMP:20261127T104419
+DTSTART:20250624T070000
+DTEND:20250624T101200
+SUMMARY:W009: 40% in the heat (3.2 h)
+DESCRIPTION:New worker (Line Cook\, Sample Restaurant). Slow start from NIO
+ SH 2016-106 Table 4-1. Heat Shield helps you plan for heat safety. It does
+  not replace a licensed safety professional or an attorney.
+END:VEVENT
+BEGIN:VEVENT
+UID:W009-20250625@heat-shield
+DTSTAMP:20261127T104419
+DTSTART:20250625T070000
+DTEND:20250625T114800
+SUMMARY:W009: 60% in the heat (4.8 h)
+DESCRIPTION:New worker (Line Cook\, Sample Restaurant). Slow start from NIO
+ SH 2016-106 Table 4-1. Heat Shield helps you plan for heat safety. It does
+  not replace a licensed safety professional or an attorney.
+END:VEVENT
+BEGIN:VEVENT
+UID:W009-20250626@heat-shield
+DTSTAMP:20261127T104419
+DTSTART:20250626T070000
+DTEND:20250626T132400
+SUMMARY:W009: 80% in the heat (6.4 h)
+DESCRIPTION:New worker (Line Cook\, Sample Restaurant). Slow start from NIO
+ SH 2016-106 Table 4-1. Heat Shield helps you plan for heat safety. It does
+  not replace a licensed safety professional or an attorney.
+END:VEVENT
+BEGIN:VEVENT
+UID:W011-20250621@heat-shield
+DTSTAMP:20261127T104419
+DTSTART:20250621T070000
+DTEND:20250621T110000
+SUMMARY:W011: 50% in the heat (4.0 h)
+DESCRIPTION:Returning worker (Line Cook\, Sample Restaurant). Slow start fr
+ om NIOSH 2016-106 Table 4-1. Heat Shield helps you plan for heat safety. I
+ t does not replace a licensed safety professional or an attorney.
+END:VEVENT
+BEGIN:VEVENT
+UID:W011-20250622@heat-shield
+DTSTAMP:20261127T104419
+DTSTART:20250622T070000
+DTEND:20250622T114800
+SUMMARY:W011: 60% in the heat (4.8 h)
+DESCRIPTION:Returning worker (Line Cook\, Sample Restaurant). Slow start fr
+ om NIOSH 2016-106 Table 4-1. Heat Shield helps you plan for heat safety. I
+ t does not replace a licensed safety professional or an attorney.
+END:VEVENT
+BEGIN:VEVENT
+UID:W011-20250623@heat-shield
+DTSTAMP:20261127T104419
+DTSTART:20250623T070000
+DTEND:20250623T132400
+SUMMARY:W011: 80% in the heat (6.4 h)
+DESCRIPTION:Returning worker (Line Cook\, Sample Restaurant). Slow start fr
+ om NIOSH 2016-106 Table 4-1. Heat Shield helps you plan for heat safety. I
+ t does not replace a licensed safety professional or an attorney.
+END:VEVENT
+BEGIN:VEVENT
+UID:W016-20250621@heat-shield
+DTSTAMP:20261127T104419
+DTSTART:20250621T070000
+DTEND:20250621T110000
+SUMMARY:W016: 50% in the heat (4.0 h)
+DESCRIPTION:Returning worker (Line Cook\, Sample Restaurant). Slow start fr
+ om NIOSH 2016-106 Table 4-1. Heat Shield helps you plan for heat safety. I
+ t does not replace a licensed safety professional or an attorney.
+END:VEVENT
+BEGIN:VEVENT
+UID:W016-20250622@heat-shield
+DTSTAMP:20261127T104419
+DTSTART:20250622T070000
+DTEND:20250622T114800
+SUMMARY:W016: 60% in the heat (4.8 h)
+DESCRIPTION:Returning worker (Line Cook\, Sample Restaurant). Slow start fr
+ om NIOSH 2016-106 Table 4-1. Heat Shield helps you plan for heat safety. I
+ t does not replace a licensed safety professional or an attorney.
+END:VEVENT
+BEGIN:VEVENT
+UID:W016-20250623@heat-shield
+DTSTAMP:20261127T104419
+DTSTART:20250623T070000
+DTEND:20250623T132400
+SUMMARY:W016: 80% in the heat (6.4 h)
+DESCRIPTION:Returning worker (Line Cook\, Sample Restaurant). Slow start fr
+ om NIOSH 2016-106 Table 4-1. Heat Shield helps you plan for heat safety. I
+ t does not replace a licensed safety professional or an attorney.
+END:VEVENT
+BEGIN:VEVENT
+UID:W018-20250623@heat-shield
+DTSTAMP:20261127T104419
+DTSTART:20250623T070000
+DTEND:20250623T083600
+SUMMARY:W018: 20% in the heat (1.6 h)
+DESCRIPTION:New worker (Dishwasher\, Sample Restaurant). Slow start from NI
+ OSH 2016-106 Table 4-1. Heat Shield helps you plan for heat safety. It doe
+ s not replace a licensed safety professional or an attorney.
+END:VEVENT
+BEGIN:VEVENT
+UID:W018-20250624@heat-shield
+DTSTAMP:20261127T104419
+DTSTART:20250624T070000
+DTEND:20250624T101200
+SUMMARY:W018: 40% in the heat (3.2 h)
+DESCRIPTION:New worker (Dishwasher\, Sample Restaurant). Slow start from NI
+ OSH 2016-106 Table 4-1. Heat Shield helps you plan for heat safety. It doe
+ s not replace a licensed safety professional or an attorney.
+END:VEVENT
+BEGIN:VEVENT
+UID:W018-20250625@heat-shield
+DTSTAMP:20261127T104419
+DTSTART:20250625T070000
+DTEND:20250625T114800
+SUMMARY:W018: 60% in the heat (4.8 h)
+DESCRIPTION:New worker (Dishwasher\, Sample Restaurant). Slow start from NI
+ OSH 2016-106 Table 4-1. Heat Shield helps you plan for heat safety. It doe
+ s not replace a licensed safety professional or an attorney.
+END:VEVENT
+BEGIN:VEVENT
+UID:W018-20250626@heat-shield
+DTSTAMP:20261127T104419
+DTSTART:20250626T070000
+DTEND:20250626T132400
+SUMMARY:W018: 80% in the heat (6.4 h)
+DESCRIPTION:New worker (Dishwasher\, Sample Restaurant). Slow start from NI
+ OSH 2016-106 Table 4-1. Heat Shield helps you plan for heat safety. It doe
+ s not replace a licensed safety professional or an attorney.
+END:VEVENT
+BEGIN:VEVENT
+UID:W021-20250621@heat-shield
+DTSTAMP:20261127T104419
+DTSTART:20250621T070000
+DTEND:20250621T114800
+SUMMARY:W021: 60% in the heat (4.8 h)
+DESCRIPTION:New worker (Landscaper\, Sample Landscaping Co.). Slow start fr
+ om NIOSH 2016-106 Table 4-1. Heat Shield helps you plan for heat safety. I
+ t does not replace a licensed safety professional or an attorney.
+END:VEVENT
+BEGIN:VEVENT
+UID:W021-20250622@heat-shield
+DTSTAMP:20261127T104419
+DTSTART:20250622T070000
+DTEND:20250622T132400
+SUMMARY:W021: 80% in the heat (6.4 h)
+DESCRIPTION:New worker (Landscaper\, Sample Landscaping Co.). Slow start fr
+ om NIOSH 2016-106 Table 4-1. Heat Shield helps you plan for heat safety. I
+ t does not replace a licensed safety professional or an attorney.
+END:VEVENT
+BEGIN:VEVENT
+UID:W022-20250621@heat-shield
+DTSTAMP:20261127T104419
+DTSTART:20250621T070000
+DTEND:20250621T114800
+SUMMARY:W022: 60% in the heat (4.8 h)
+DESCRIPTION:New worker (Crew Lead\, Sample Landscaping Co.). Slow start fro
+ m NIOSH 2016-106 Table 4-1. Heat Shield helps you plan for heat safety. It
+  does not replace a licensed safety professional or an attorney.
+END:VEVENT
+BEGIN:VEVENT
+UID:W022-20250622@heat-shield
+DTSTAMP:20261127T104419
+DTSTART:20250622T070000
+DTEND:20250622T132400
+SUMMARY:W022: 80% in the heat (6.4 h)
+DESCRIPTION:New worker (Crew Lead\, Sample Landscaping Co.). Slow start fro
+ m NIOSH 2016-106 Table 4-1. Heat Shield helps you plan for heat safety. It
+  does not replace a licensed safety professional or an attorney.
+END:VEVENT
+BEGIN:VEVENT
+UID:W023-20250621@heat-shield
+DTSTAMP:20261127T104419
+DTSTART:20250621T070000
+DTEND:20250621T101200
+SUMMARY:W023: 40% in the heat (3.2 h)
+DESCRIPTION:New worker (Roofing Helper\, Sample Roofing Co.). Slow start fr
+ om NIOSH 2016-106 Table 4-1. Heat Shield helps you plan for heat safety. I
+ t does not replace a licensed safety professional or an attorney.
+END:VEVENT
+BEGIN:VEVENT
+UID:W023-20250622@heat-shield
+DTSTAMP:20261127T104419
+DTSTART:20250622T070000
+DTEND:20250622T114800
+SUMMARY:W023: 60% in the heat (4.8 h)
+DESCRIPTION:New worker (Roofing Helper\, Sample Roofing Co.). Slow start fr
+ om NIOSH 2016-106 Table 4-1. Heat Shield helps you plan for heat safety. I
+ t does not replace a licensed safety professional or an attorney.
+END:VEVENT
+BEGIN:VEVENT
+UID:W023-20250623@heat-shield
+DTSTAMP:20261127T104419
+DTSTART:20250623T070000
+DTEND:20250623T132400
+SUMMARY:W023: 80% in the heat (6.4 h)
+DESCRIPTION:New worker (Roofing Helper\, Sample Roofing Co.). Slow start fr
+ om NIOSH 2016-106 Table 4-1. Heat Shield helps you plan for heat safety. I
+ t does not replace a licensed safety professional or an attorney.
+END:VEVENT
+BEGIN:VEVENT
+UID:W025-20250621@heat-shield
+DTSTAMP:20261127T104419
+DTSTART:20250621T070000
+DTEND:20250621T083600
+SUMMARY:W025: 20% in the heat (1.6 h)
+DESCRIPTION:New worker (Dishwasher\, Sample Restaurant). Slow start from NI
+ OSH 2016-106 Table 4-1. Heat Shield helps you plan for heat safety. It doe
+ s not replace a licensed safety professional or an attorney.
+END:VEVENT
+BEGIN:VEVENT
+UID:W025-20250622@heat-shield
+DTSTAMP:20261127T104419
+DTSTART:20250622T070000
+DTEND:20250622T101200
+SUMMARY:W025: 40% in the heat (3.2 h)
+DESCRIPTION:New worker (Dishwasher\, Sample Restaurant). Slow start from NI
+ OSH 2016-106 Table 4-1. Heat Shield helps you plan for heat safety. It doe
+ s not replace a licensed safety professional or an attorney.
+END:VEVENT
+BEGIN:VEVENT
+UID:W025-20250623@heat-shield
+DTSTAMP:20261127T104419
+DTSTART:20250623T070000
+DTEND:20250623T114800
+SUMMARY:W025: 60% in the heat (4.8 h)
+DESCRIPTION:New worker (Dishwasher\, Sample Restaurant). Slow start from NI
+ OSH 2016-106 Table 4-1. Heat Shield helps you plan for heat safety. It doe
+ s not replace a licensed safety professional or an attorney.
+END:VEVENT
+BEGIN:VEVENT
+UID:W025-20250624@heat-shield
+DTSTAMP:20261127T104419
+DTSTART:20250624T070000
+DTEND:20250624T132400
+SUMMARY:W025: 80% in the heat (6.4 h)
+DESCRIPTION:New worker (Dishwasher\, Sample Restaurant). Slow start from NI
+ OSH 2016-106 Table 4-1. Heat Shield helps you plan for heat safety. It doe
+ s not replace a licensed safety professional or an attorney.
+END:VEVENT
+END:VCALENDAR
