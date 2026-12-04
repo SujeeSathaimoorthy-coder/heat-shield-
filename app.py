@@ -17,7 +17,9 @@ from jha import to_bytes as jha_bytes
 from loaders import RosterError, load_roster
 from plan import build_plan
 from plan import to_bytes as plan_bytes
-from triggers import daily_triggers, load_rules, rule_for_state
+from triggers import daily_triggers, load_rules, rule_for_state, triggers
+from worker_docs import summary_pdf, toolbox_talk_docx, toolbox_talk_pdf, wallet_card_pdf
+from worker_text import SPANISH_REVIEWED
 from weather import WeatherError, load_station_csv, weather_for_zip
 from workrest import NIOSH_URL, OREGON_URL, add_work_rest, band_table
 
@@ -214,6 +216,27 @@ with results_tab:
                                file_name="slow_start_calendar.ics", mime="text/calendar")
         else:
             st.info("Add a roster on the Upload tab to get the job hazard sheets and the calendar file.")
+
+                # Worker materials (Week 5)
+    st.subheader("For workers: English and Spanish")
+    if not SPANISH_REVIEWED:
+        st.warning("The Spanish is a first draft. A fluent speaker must check it before you hand it out.")
+    lines = triggers(rule, clothing)
+    initial = lines[0][2] if lines else 80
+    high = lines[-1][2] if len(lines) > 1 else 90
+    measure = lines[0][1] if lines else "heat_index"
+    col_c, col_d = st.columns(2)
+    with col_c:
+        st.download_button("Wallet card (PDF, print double-sided)", wallet_card_pdf(er),
+                           file_name="heat_wallet_card.pdf", mime="application/pdf")
+        st.download_button("One-page wall summary (PDF)",
+                           summary_pdf(initial, high, er, rule["name"], measure),
+                           file_name="heat_plan_summary.pdf", mime="application/pdf")
+    with col_d:
+        st.download_button("10-minute toolbox talk + sign-in sheet (PDF)", toolbox_talk_pdf(),
+                           file_name="toolbox_talk.pdf", mime="application/pdf")
+        st.download_button("Toolbox talk (Word, to edit)", toolbox_talk_docx(),
+                           file_name="toolbox_talk.docx", mime=word)
 
 st.divider()
 st.caption(f"{NOT_LEGAL_ADVICE}  Rules file reviewed {rules_date}.  Built by Sujee Sathai for ChiEAC.")

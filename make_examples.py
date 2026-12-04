@@ -17,8 +17,9 @@ from exports import calendar_ics, schedule_xlsx
 from jha import build_jha
 from loaders import load_roster
 from plan import build_plan
-from triggers import daily_triggers, load_rules, rule_for_state
+from triggers import daily_triggers, load_rules, rule_for_state, triggers
 from weather import load_station_csv
+from worker_docs import summary_pdf, toolbox_talk_pdf, wallet_card_pdf
 from workrest import add_work_rest, band_table
 
 ROOT = Path(__file__).resolve().parent
@@ -54,7 +55,10 @@ def make_packet(state, rules, rules_date, roster, weather, today):
     build_plan(rule, survey, days, cal, rules_date, today).save(OUT / f"plan_{name}.docx")
     (OUT / f"schedule_{name}.xlsx").write_bytes(
         schedule_xlsx(days, band_table(), hourly, cal, rule["name"], today))
-    print(f"  {name}: plan + schedule")
+    lines = triggers(rule, survey["clothing"])
+    (OUT / f"summary_{name}.pdf").write_bytes(
+        summary_pdf(lines[0][2], lines[-1][2], survey["er"], rule["name"], lines[0][1], today))
+    print(f"  {name}: plan + schedule + wall summary")
     return first_day, len(days)
 
 
@@ -73,5 +77,7 @@ if __name__ == "__main__":
     build_jha(roster["job"], today).save(OUT / "jha_sample_crew.docx")
     (OUT / "slow_start_calendar.ics").write_bytes(
         calendar_ics(roster, first_day, n_days, SURVEY["shift_hours"]))
-    print("  jha_sample_crew.docx + slow_start_calendar.ics")
+    (OUT / "wallet_card.pdf").write_bytes(wallet_card_pdf(today=today))
+    (OUT / "toolbox_talk.pdf").write_bytes(toolbox_talk_pdf(today))
+    print("  jha_sample_crew.docx + slow_start_calendar.ics + wallet_card.pdf + toolbox_talk.pdf")
     print("Done:", len(list(OUT.iterdir())), "files")
