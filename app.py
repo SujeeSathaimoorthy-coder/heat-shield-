@@ -15,6 +15,7 @@ from exports import calendar_ics, schedule_xlsx
 from jha import build_jha
 from jha import to_bytes as jha_bytes
 from loaders import RosterError, load_roster
+from password_gate import check_password
 from plan import build_plan
 from plan import to_bytes as plan_bytes
 from triggers import daily_triggers, load_rules, rule_for_state, triggers
@@ -33,6 +34,9 @@ st.set_page_config(page_title="Heat Shield", page_icon="☀️", layout="wide")
 st.title("☀️ Heat Shield")
 st.caption("A heat safety plan for small employers: water, rest, shade, and a slow start for new workers.")
 st.info(PRIVACY)
+
+if not check_password():      # password screen (see password_gate.py)
+    st.stop()
 
 rules, rules_date = load_rules()
 survey_tab, upload_tab, results_tab = st.tabs(["1. Site survey", "2. Upload", "3. Results"])
